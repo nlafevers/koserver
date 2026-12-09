@@ -668,8 +668,8 @@ intact.
 When a swap leaves the catalogue stale, partial, or showing old authors/tags/series, force
 a clean rebuild with `reindex` (below) rather than trusting the incremental sync.
 
-**Forcing a full re-index** (requires the updated binary — a build carrying the `reindex`
-subcommand). Stop the server first so it isn't racing the background worker:
+**Forcing a full re-index** (requires KOPDS v1.2.0 or later, the first release with the
+`reindex` subcommand). Stop the server first so it isn't racing the background worker:
 
 ```bash
 sudo systemctl stop kopds

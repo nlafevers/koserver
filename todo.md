@@ -33,7 +33,7 @@ GOCACHE=/tmp/kosync-gocache go test ./...
 
 **Fix:** In `Load()` in `internal/config/config.go` in **both** apps, add three `viper.AddConfigPath` calls immediately after the existing `viper.AddConfigPath("./config")` line. The new paths are added **after** the existing ones so Docker and development working-directory configs still take precedence. `os` and `path/filepath` are already imported in both files.
 
-- [x] **TDL-004** Add config search paths to KOPDS (Commit: kopds:ade95ab)
+- [x] **TDL-004** Add config search paths to KOPDS (Commit: kopds:8f539d3)
   - **Repos:** kopds
   - **Read:** kopds/internal/config/config.go, kopds/internal/config/config_test.go
   - **Edit:** kopds/internal/config/config.go, kopds/internal/config/config_test.go

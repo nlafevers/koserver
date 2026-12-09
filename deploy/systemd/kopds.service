@@ -19,7 +19,9 @@ Restart=on-failure
 RestartSec=5
 
 # Configuration. Use absolute paths so they do not depend on the working
-# directory. Alternatively, point at an EnvironmentFile=/etc/kopds/kopds.env.
+# directory. Alternatively, point at an EnvironmentFile=/etc/kopds/kopds.env,
+# or put the settings in /etc/kopds/config.yaml (needs KOPDS v1.2.0+).
+# Environment= lines override values in config.yaml.
 Environment=KOPDS_LIBRARY_PATH=/srv/calibre/library
 Environment=KOPDS_DATABASE_PATH=/var/lib/kopds/kopds.db
 Environment=KOPDS_IMAGE_CACHE_PATH=/var/lib/kopds/cache/images

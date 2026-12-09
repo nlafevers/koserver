@@ -133,7 +133,7 @@ Both apps read their settings from environment variables. The full list lives in
 
 You will set these in the systemd unit in step A5.
 
-> **Use environment variables for native installs, not `config.yaml`.** Both apps also support a `config.yaml` file, but they only search the working directory at startup — which is `/` under systemd and wherever your shell is for CLI commands. Neither is a predictable place for a config file. Set everything in the `Environment=` lines of your systemd unit as shown in step A5.
+> **Environment variables or `/etc/<app>/config.yaml`.** This guide sets everything in the `Environment=` lines of the systemd unit (step A5), so all settings sit in one visible place. Both apps can also read a `config.yaml` file. From KOPDS v1.2.0 and KOSYNC v1.1.0 they look for it in stable locations, `/etc/kopds/config.yaml` and `/etc/kosync/config.yaml` among them, so the file is found under systemd and from CLI commands alike. Environment variables always override the file. Earlier releases searched only the working directory, so use environment variables with those. See each app's README for the full search order.
 
 ### A4. Create your first login
 

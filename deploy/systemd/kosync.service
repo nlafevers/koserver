@@ -19,7 +19,9 @@ Restart=on-failure
 RestartSec=5
 
 # Configuration. Use absolute paths so they do not depend on the working
-# directory. Alternatively, point at an EnvironmentFile=/etc/kosync/kosync.env.
+# directory. Alternatively, point at an EnvironmentFile=/etc/kosync/kosync.env,
+# or put the settings in /etc/kosync/config.yaml (needs KOSYNC v1.1.0+).
+# Environment= lines override values in config.yaml.
 Environment=KOSYNC_DATABASE_PATH=/var/lib/kosync/kosync.db
 Environment=KOSYNC_PORT=8081
 Environment=KOSYNC_LOG_LEVEL=info
